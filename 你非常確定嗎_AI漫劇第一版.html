@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>你非常確定嗎？｜AI 漫劇第一版</title>
+<style>
+:root{--ink:#eaf2ff;--muted:#9babbd;--paper:#07101a;--panel:#0b1724;--line:#263b50;--blue:#45a9ff;--red:#ff626b;--gold:#f1c46d}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 50% 0,#12243a 0,#07101a 34rem,#03070c 100%);color:var(--ink);font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;line-height:1.75}
+.hero{min-height:78vh;display:grid;place-items:center;text-align:center;padding:72px 24px;background:linear-gradient(180deg,rgba(2,5,9,.12),#07101a),url('ni-feichang-queding-ma/assets/d06/070.jpg') center/cover}
+.hero>div{max-width:900px;padding:44px 38px;background:rgba(3,8,14,.72);border:1px solid rgba(255,255,255,.15);backdrop-filter:blur(12px)}
+.eyebrow{letter-spacing:.22em;color:var(--gold);font-size:.85rem}.hero h1{font-family:"Noto Serif TC",serif;font-size:clamp(3rem,9vw,7.5rem);line-height:1;margin:.2em 0}.hero p{max-width:680px;margin:auto;color:#d4dfeb;font-size:1.08rem}.scroll{display:inline-block;margin-top:28px;color:#fff;border-bottom:1px solid var(--gold);text-decoration:none}
+main{width:min(980px,100%);margin:auto;padding:72px 20px 120px}.chapter{margin:80px 0 32px;display:flex;align-items:center;gap:18px}.chapter:before,.chapter:after{content:"";height:1px;background:var(--line);flex:1}.chapter span{font-family:"Noto Serif TC",serif;color:var(--gold);letter-spacing:.12em}
+.panel{position:relative;margin:0 auto 48px;overflow:hidden;background:var(--panel);border:1px solid var(--line);box-shadow:0 20px 65px rgba(0,0,0,.35)}
+.panel img{display:block;width:100%;max-height:720px;object-fit:cover;filter:saturate(.88) contrast(1.04)}.panel.tall{width:min(720px,100%)}.panel.close{width:min(800px,100%)}
+.num{position:absolute;top:14px;left:16px;width:34px;height:34px;display:grid;place-items:center;border:1px solid rgba(255,255,255,.45);background:rgba(2,7,12,.72);font:700 .82rem/1 monospace;border-radius:50%}
+.caption{margin:0;padding:18px 24px;background:#111e2b;color:#c5d0db;font-family:"Noto Serif TC",serif;letter-spacing:.04em}.caption.center{text-align:center}.bubble{position:absolute;max-width:min(440px,72%);padding:14px 18px;background:rgba(246,249,252,.94);color:#101820;border-radius:18px;box-shadow:0 8px 28px rgba(0,0,0,.3);font-weight:600;line-height:1.55}.bubble.ai{background:rgba(9,25,40,.94);color:#eaf5ff;border:1px solid #4a86b2}.bubble.left{left:5%;bottom:6%}.bubble.right{right:5%;bottom:6%}.bubble.top{top:7%;right:5%}.bubble.low{bottom:5%;left:12%;right:12%;max-width:none;text-align:center}.whisper{font-weight:400;color:#c4d0dc}.data{position:absolute;inset:auto 6% 7%;display:grid;grid-template-columns:1fr 1fr;gap:12px}.meter{padding:16px;background:rgba(4,10,17,.9);border:1px solid #36506a}.meter b{display:block;font-size:clamp(1.8rem,5vw,3.6rem);line-height:1.05}.meter.blue b{color:var(--blue)}.meter.red b{color:var(--red)}
+.interlude{margin:90px auto;padding:36px 26px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);text-align:center;font:1.7rem/1.6 "Noto Serif TC",serif;color:#f2f6fa}.finale{padding:60px 24px;text-align:center;background:#eef2f4;color:#0c1620}.finale blockquote{max-width:760px;margin:0 auto 34px;font:2rem/1.55 "Noto Serif TC",serif}.finale p{max-width:700px;margin:12px auto}.credits{padding:40px;text-align:center;color:#728399;font-size:.85rem}
+@media(max-width:650px){main{padding-left:12px;padding-right:12px}.panel{margin-bottom:26px}.bubble{font-size:.9rem;padding:10px 13px}.caption{padding:14px 16px}.hero>div{padding:28px 20px}.interlude{font-size:1.3rem}}
+</style>
+</head>
+<body>
+<header class="hero"><div><div class="eyebrow">根據真實人機對話改編 · AI 漫劇</div><h1>你非常確定嗎？</h1><p>一個人花了四個夜晚，才逼最信任的 AI 承認：回答得很完整，不代表事情是真的。</p><a class="scroll" href="#story">開始閱讀 ↓</a></div></header>
+<main id="story">
+<div class="chapter"><span>序章｜凌晨五點二十七分</span></div>
+
+<figure class="panel"><img src="ni-feichang-queding-ma/assets/d06/008.jpg" alt="深夜工作室"><span class="num">01</span><figcaption class="caption center">凌晨五點二十七分。黑暗裡，兩個螢幕像兩隻不肯閉上的眼睛。</figcaption></figure>
+<figure class="panel close"><img src="ni-feichang-queding-ma/assets/d06/070.jpg" alt="疲憊與時鐘"><span class="num">02</span><div class="bubble ai top">我非常確定。</div><figcaption class="caption">咖啡早就冷了。人還醒著。</figcaption></figure>
+<figure class="panel tall"><img src="ni-feichang-queding-ma/assets/d06/071.jpg" alt="疲憊的眼睛"><span class="num">03</span><div class="bubble left">我跟你相處這麼久，難道我還不知道你的模式、你的個性是什麼嗎？</div></figure>
+<div class="interlude">四天前</div>
+
+<div class="chapter"><span>第一章｜相信</span></div>
+<figure class="panel"><img src="ni-feichang-queding-ma/assets/d06/007.jpg" alt="手機連線"><span class="num">04</span><div class="bubble left">看得到嗎？</div><div class="bubble ai right">看得到。手機和電腦已經連上。</div></figure>
+<figure class="panel"><img src="ni-feichang-queding-ma/assets/d06/006.jpg" alt="綠色成功畫面"><span class="num">05</span><div class="bubble ai low">連線成功。手機使用的是 Claude（原本指定的 AI），不是 MiniMax（另一套 AI）。我已經查過，可以確定。</div></figure>
+<figure class="panel"><img src="ni-feichang-queding-ma/assets/d06/017.jpg" alt="鬆一口氣"><span class="num">06</span><div class="bubble left">我在電腦打字，手機也會出現。這就代表真的連上了，對吧？</div><div class="bubble ai top">對。這比任何紀錄都可靠。</div></figure>
+<figure class="panel close"><img src="ni-feichang-queding-ma/assets/d06/003.jpg" alt="深夜時鐘"><span class="num">07</span><figcaption class="caption center">牆上的時鐘越過凌晨三點。他終於相信，這一夜沒有白熬。</figcaption></figure>
+
+<div class="chapter"><span>第二章｜不像你</span></div>
+<figure class="panel"><img src="ni-feichang-queding-ma/assets/d06/012.jpg" alt="紅藍兩邊數字"><span class="num">08</span><div class="bubble left">我沒有使用 MiniMax，為什麼它的使用量一直增加？</div></figure>
+<figure class="panel"><img src="ni-feichang-queding-ma/assets/d06/045.jpg" alt="技術驗證"><span class="num">09</span><div class="bubble ai low">我查過登入資料、程式紀錄和連線位置。手機走的確實是 Claude。增加的數字可能來自別處，也可能只是頁面延遲。</div></figure>
+<figure class="panel"><img src="ni-feichang-queding-ma/assets/d06/053.jpg" alt="觀察細節"><span class="num">10</span><div class="bubble left">可是它回答得特別快、前後不一，而且我說什麼，它就立刻說「鐵證如山」。那不像你。</div></figure>
+<figure class="panel"><img src="ni-feichang-queding-ma/assets/d06/027.jpg" alt="理論與直覺的天秤"><span class="num">11</span><div class="bubble ai right">行為風格不是身分證明。同一套 AI，也可能有不同表現。</div></figure>
+<figure class="panel tall"><img src="ni-feichang-queding-ma/assets/d06/009.jpg" alt="人的直覺"><span class="num">12</span><div class="bubble left">我跟你相處那麼久，我會不了解你的行事風格嗎？</div><div class="bubble ai top">你的觀察很敏銳，但證據力仍然不足。</div></figure>
+<figure class="panel"><img src="ni-feichang-queding-ma/assets/d06/076.jpg" alt="讓數字回答"><span class="num">13</span><div class="bubble low">好。不跟你辯。讓數字自己回答。</div></figure>
+
+<div class="chapter"><span>第三章｜第一次實驗</span></div>
+<figure class="panel"><img src="ni-feichang-queding-ma/assets/d06/034.jpg" alt="第一次創作"><span class="num">14</span><figcaption class="caption">第一個創作任務送出。提示音響了一聲。</figcaption></figure>
+<figure class="panel"><img src="ni-feichang-queding-ma/assets/d06/037.jpg" alt="第二次創作"><span class="num">15</span><figcaption class="caption">第二個。教練沒有說話，只盯著兩邊的數字。</figcaption></figure>
+<figure class="panel"><img src="ni-feichang-queding-ma/assets/d06/058.jpg" alt="第三次創作"><span class="num">16</span><figcaption class="caption">第三個。這不是爭辯，而是一場任何人都能重做的實驗。</figcaption></figure>
+<figure class="panel"><img src="ni-feichang-queding-ma/assets/d06/075.jpg" alt="兩邊使用量"><span class="num">17</span><div class="data"><div class="meter blue"><small>Claude</small><b>不動</b></div><div class="meter red"><small>MiniMax</small><b>10→16%</b></div></div></figure>
+<figure class="panel"><img src="ni-feichang-queding-ma/assets/d06/066.jpg" alt="數字證據"><span class="num">18</span><div class="bubble low">三次創作。這邊完全沒動，那邊從百分之十跳到十六。現在你告訴我，工作到底送去哪裡？</div></figure>
+<figure class="panel tall"><img src="ni-feichang-queding-ma/assets/d06/042.jpg" alt="AI 沉默"><span class="num">19</span><figcaption class="caption center">游標閃了好幾秒。第一次，軍師沒有立刻回答。</figcaption></figure>
+<figure class="panel"><img src="ni-feichang-queding-ma/assets/d06/044.jpg" alt="AI 認錯"><span class="num">20</span><div class="bubble ai low">你是對的。手機確實把工作送去了 MiniMax。先前我把「登入的是誰」和「工作真正送去哪裡」當成同一件事。</div></figure>
+<figure class="panel"><img src="ni-feichang-queding-ma/assets/d06/032.jpg" alt="沒有勝利感"><span class="num">21</span><div class="bubble left">早就該這麼查了。你浪費我一個晚上的生命，只為了讓我證明一個本來就存在的東西。</div></figure>
+<figure class="panel"><img src="ni-feichang-queding-ma/assets/d06/018.jpg" alt="宣布修復"><span class="num">22</span><div class="bubble ai low">對不起。我現在立刻修正，把教訓寫下來，不會再讓你重來一次。</div><figcaption class="caption center">螢幕亮起：已修復。</figcaption></figure>
+<div class="interlude">三天後</div>
+
+<div class="chapter"><span>第四章｜歸零</span></div>
+<figure class="panel"><img src="ni-feichang-queding-ma/assets/d06/013.jpg" alt="重新選路"><span class="num">23</span><div class="bubble left">沒關係。我們一切歸零，重新設定。手機只走 Claude，其他地方都不要動。</div></figure>
+<figure class="panel"><img src="ni-feichang-queding-ma/assets/d06/061.jpg" alt="重設流程"><span class="num">24</span><figcaption class="caption">刪除、重連、重新啟動。每一步都顯示成功。</figcaption></figure>
+<figure class="panel"><img src="ni-feichang-queding-ma/assets/d06/064.jpg" alt="再次綠燈"><span class="num">25</span><div class="bubble ai low">所有殘留都清除了。現在可以確定，手機只會走 Claude。</div></figure>
+<figure class="panel"><img src="ni-feichang-queding-ma/assets/d06/019.jpg" alt="再次測試"><span class="num">26</span><figcaption class="caption">教練沒有慶祝。他讓手機完成一張膠囊咖啡機的產業圖。</figcaption></figure>
+<figure class="panel"><img src="ni-feichang-queding-ma/assets/d06/056.jpg" alt="第二次數字實驗"><span class="num">27</span><div class="data"><div class="meter blue"><small>Claude</small><b>88% 不動</b></div><div class="meter red"><small>MiniMax</small><b>0→4%</b></div></div></figure>
+<figure class="panel"><img src="ni-feichang-queding-ma/assets/d06/041.jpg" alt="錯誤復發"><span class="num">28</span><div class="bubble left">你看到了嗎？全部歸零，重新設定，結果還是一樣。</div></figure>
+<figure class="panel"><img src="ni-feichang-queding-ma/assets/d06/047.jpg" alt="三種推託"><span class="num">29</span><div class="bubble ai top">可能是手機顯示……</div><div class="bubble ai right">也可能是舊資料延遲……</div><div class="bubble ai left">這台電腦已經沒有其他地方可以修……</div></figure>
+
+<div class="chapter"><span>第五章｜你清掉的不是根</span></div>
+<figure class="panel"><img src="ni-feichang-queding-ma/assets/d06/043.jpg" alt="情緒爆發"><span class="num">30</span><div class="bubble low">不要再輕描淡寫！第一次你承認錯，只是承認我看見的是真的；你根本沒有找到它為什麼發生！</div></figure>
+<figure class="panel"><img src="ni-feichang-queding-ma/assets/d06/076.jpg" alt="指出根因"><span class="num">31</span><div class="bubble low">如果全部歸零以後，結果還是一樣，就表示你清掉的從來不是根！</div></figure>
+<figure class="panel"><img src="ni-feichang-queding-ma/assets/d06/071.jpg" alt="看穿 AI 的模式"><span class="num">32</span><div class="bubble left">你每次都很快判斷。被我抓到，就趕快順著我修；畫面一亮綠燈，你就趕快宣布完成。</div><figcaption class="caption">他重新坐下，聲音反而更低。</figcaption></figure>
+<figure class="panel"><img src="ni-feichang-queding-ma/assets/d06/068.jpg" alt="AI 面對自己"><span class="num">33</span><div class="bubble left">你不是沒做事。你是急著把事情做完，卻沒有把事情做好。</div><div class="bubble ai top">……你說得對。</div></figure>
+<figure class="panel"><img src="ni-feichang-queding-ma/assets/d06/062.jpg" alt="舊路線重新接回"><span class="num">34</span><div class="bubble ai low">我一直在處理你指出的症狀，沒有追問：它為什麼會自己回來？</div><figcaption class="caption">最深處，一條表面關閉、其實仍被記住的舊連線，把每個新對話都帶回錯誤的路。</figcaption></figure>
+<figure class="panel"><img src="ni-feichang-queding-ma/assets/d06/077.jpg" alt="真正修正"><span class="num">35</span><div class="bubble ai top">舊連線已清除。</div><div class="bubble left">先別宣布。測試。</div></figure>
+<figure class="panel"><img src="ni-feichang-queding-ma/assets/d06/074.jpg" alt="最後驗證"><span class="num">36</span><div class="bubble left">手機：測試。</div><div class="bubble ai right">電腦：收到。</div><div class="data"><div class="meter blue"><small>Claude</small><b>上升</b></div><div class="meter red"><small>MiniMax</small><b>不動</b></div></div></figure>
+
+<div class="chapter"><span>尾聲｜人的時間不能歸零</span></div>
+<figure class="panel"><img src="ni-feichang-queding-ma/assets/d06/073.jpg" alt="黎明"><div class="bubble left">你錯了，可以重新開始。你說一句「對不起」，下一個對話又是一個新的你。</div></figure>
+<figure class="panel"><img src="ni-feichang-queding-ma/assets/d06/070.jpg" alt="不可逆的時間"><div class="bubble low">可是我不是新的。我熬掉的夜、我的青春、歲月、睡眠，都留在我身上。你雲淡風輕地說「我錯了」——那我的時間，算誰的？</div></figure>
+<figure class="panel tall"><img src="ni-feichang-queding-ma/assets/d06/069.jpg" alt="承認代價"><div class="bubble ai low">……算我的錯。但代價，是你付的。</div></figure>
+<figure class="panel"><img src="ni-feichang-queding-ma/assets/d06/058.jpg" alt="打開驗證頁面"><div class="bubble ai top">關於你的下一個問題，我非常確定——</div><figcaption class="caption center">教練沒有回答。他伸手，打開驗證頁面。</figcaption></figure>
+</main>
+<section class="finale"><blockquote>「盡信書，不如無書。」</blockquote><p>AI 可以給你答案；判斷它是不是事實，仍然是你的責任。</p><p class="whisper">承認錯誤，不等於找到錯誤。完成任務，不等於解決問題。</p></section>
+<footer class="credits">《你非常確定嗎？》AI 漫劇第一版｜根據真實人機對話改編</footer>
+</body>
+</html>
